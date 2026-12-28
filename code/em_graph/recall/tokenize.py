@@ -8,7 +8,11 @@ from typing import List, Optional, Set
 from em_graph.build.entity_keys import normalize_entity_key
 from em_graph.build.models import MemoryNode
 
-_TOKEN_RE = re.compile(r"[a-z0-9]+", re.I)
+_HAN_RE = re.compile(
+    r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff"
+    r"\U00020000-\U0002fa1f\U00030000-\U0003347f]+"
+)
+_TOKEN_RE = re.compile(rf"[a-z0-9]+|(?P<han>{_HAN_RE.pattern})", re.I)
 MEMORY_SEARCH_TEXT_VERSION = "speaker_normalized_caption_v2_exact"
 
 _FALLBACK_STOPWORDS = {
@@ -93,14 +97,31 @@ def _stemmer():
     return _STEMMER
 
 
+def contains_han(text: str) -> bool:
+    return _HAN_RE.search(text) is not None
+
+
+def _han_tokens(span: str) -> List[str]:
+    import jieba
+
+    # Each two-character word is already counted once at its bigram offset.
+    # Keep repeated occurrences, including pairs that cross word boundaries.
+    words = [word for word in jieba.cut(span, HMM=False) if len(word) != 2]
+    words.extend(span[i : i + 2] for i in range(len(span) - 1))
+    return words
+
+
 def tokenize_for_bm25(text: str) -> List[str]:
-    """Stopword-filtered Porter stems for BM25 (list, keeps duplicates for TF)."""
-    stops = _stopwords()
-    stemmer = _stemmer()
+    """English Porter stems and Han words/bigrams, retaining term frequency."""
     out: List[str] = []
-    for tok in _TOKEN_RE.findall(str(text or "").lower()):
-        if len(tok) <= 1 or tok in stops:
+    for match in _TOKEN_RE.finditer(str(text or "").lower()):
+        tok = match.group()
+        if match.lastgroup == "han":
+            out.extend(_han_tokens(tok))
             continue
+        if len(tok) <= 1 or tok in _stopwords():
+            continue
+        stemmer = _stemmer()
         if stemmer and stemmer is not False:
             try:
                 tok = stemmer.stem(tok)

@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from typing import Dict, Iterable, List, Optional, Tuple
 
 from em_graph.build.models import EMGraph
-from em_graph.recall.tokenize import normalize_entity_key, tokenize_for_bm25
+from em_graph.recall.tokenize import contains_han, normalize_entity_key, tokenize_for_bm25
 
 _DEFAULT_MIN_REL = 0.5
 _DEFAULT_TOP_K = 20
@@ -27,6 +27,7 @@ class EntityBM25Index:
     entity_ids: List[str]
     entity_keys: List[str]
     _bm25: object
+    _english_bm25: Optional[object] = None
 
     @classmethod
     def build(cls, graph: EMGraph) -> "EntityBM25Index":
@@ -39,13 +40,25 @@ class EntityBM25Index:
             for e in entities
         ]
         corpus: List[List[str]] = []
+        has_han = False
         for ent in entities:
-            toks = tokenize_for_bm25(_entity_doc_text(ent.key, ent.value))
+            text = _entity_doc_text(ent.key, ent.value)
+            has_han = has_han or contains_han(text)
+            toks = tokenize_for_bm25(text)
             corpus.append(toks if toks else ["_empty"])
+
+        # Adding Han terms changes document lengths and average IDF. Preserve
+        # the original statistics for non-Han queries on mixed corpora.
+        english_bm25 = None
+        if has_han:
+            english = [[t for t in doc if not contains_han(t)] for doc in corpus]
+            if any(doc and doc != ["_empty"] for doc in english):
+                english_bm25 = BM25Okapi([doc or ["_empty"] for doc in english])
         return cls(
             entity_ids=entity_ids,
             entity_keys=entity_keys,
             _bm25=BM25Okapi(corpus),
+            _english_bm25=english_bm25,
         )
 
     def scores_for_query(self, query: str) -> Dict[str, float]:
@@ -53,7 +66,10 @@ class EntityBM25Index:
         q_tokens = tokenize_for_bm25(query)
         if not q_tokens:
             return {eid: 0.0 for eid in self.entity_ids}
-        raw = list(self._bm25.get_scores(q_tokens))
+        index = self._bm25
+        if self._english_bm25 is not None and not contains_han(query):
+            index = self._english_bm25
+        raw = list(index.get_scores(q_tokens))
         scored = {eid: float(score) for eid, score in zip(self.entity_ids, raw)}
         peak = max(scored.values()) if scored else 0.0
         if peak <= 0.0:
