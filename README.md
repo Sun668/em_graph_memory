@@ -27,3 +27,11 @@ are not distributed with the tag.
 
 The legacy top-level em_graph package and the historical official-compare
 experiment are not used by the paper and have been removed.
+
+## December 2026 supplementary results
+
+The newer DeepSeek configuration is **DeepSeek-V4.1-Flash-1214** (API alias
+`deepseek-flash`), distinct from the earlier `deepseek-v4-flash` comparison.
+The [retrieval results and offline significance checks](experiments/exp_2026_12_30_ablation_significance/README.md)
+cover both this model and `gpt-6-luna` on LoCoMo and ES-MemEval.
+The additional ablations measure evidence recall only.

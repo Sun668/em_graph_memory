@@ -1,0 +1,1234 @@
+{
+  "source": "27d4c911c24cb2e6f3d47378b9948f4ed6d444b5",
+  "seed": 20261230,
+  "resamples": 10000,
+  "numpy": "2.3.5",
+  "inputs": {
+    "locomo_luna_complete_top25": {
+      "result_sha256": "a1081667bdbaa1d8142ff2315d758e2ae7952546172a8606fbde6b1695f2e337",
+      "config_sha256": "6e2f6866a63c64d7d7fdacee09e6f197f23520ca0b037eafe868808c70abe8b6",
+      "parameters_sha256": "f5c58d1cfe9c7849925991c78a9e5c2826480593333632ba8aa50e842cd117ad",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_luna_noseq_top25": {
+      "result_sha256": "a6427a09e43074710303760b07228af36d83dfb98f30a09bdf65b5892a94cca8",
+      "config_sha256": "6c92491afb5293b12029645fee856083fea9dc36a3c0b7f8465aaeb90c4c5ca0",
+      "parameters_sha256": "a29f8d24c829db1e0a7caa1cf5a14884f15daee8c85990c88d0f447dbf32348d",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_luna_gate_seq_top25": {
+      "result_sha256": "3fd81f58e9951e731253a5091d31d79ce1efb8af15c55dd3ea3a1e60d9fe598e",
+      "config_sha256": "72bde4d1b1f3b10aeff12a67200e7262d0567bbdbfa2548bdee26932392117c2",
+      "parameters_sha256": "0c01fc5d7e3bbcf3abc9a31f666f134357a78254ad64d881d41ce7fe5c5a68cf",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_luna_gate_top25": {
+      "result_sha256": "192ffd23619b1e1a18ae4c9f4110554be47bbb2d20dd44906860759f85a5d9d1",
+      "config_sha256": "f389121495390b3e9b8fb2ab76ce4e06d1f72ccccbfcd5b4f40ebb7d8bad9845",
+      "parameters_sha256": "255fa50400d011a0b7a8214673f3f5f13fd71ffe62c23a3756049250bcfe4a4d",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_luna_entity_top25": {
+      "result_sha256": "88b122cc58bd34a6ddd5a0391edb826acade6c993af08e5c91d1c57768ac5a41",
+      "config_sha256": "de775b5a08125f8190f088d3d4730c222ecc79c06c5083b953ad9c726a720f11",
+      "parameters_sha256": "52547a2bf299abe6eaae94c454d1b6b527eadbeae66c6118bc544becb0494f52",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_luna_no_speaker_top25": {
+      "result_sha256": "13c169b3d2b02670d386988af44f2bd37643cfc12c8138ea51c8bf7d6ca1fc15",
+      "config_sha256": "cc445a2adbfd05b22b7dd5fc67786f4580d02f1567d6a7409615683ac04649c6",
+      "parameters_sha256": "bcd7e1f74c242ef7d4f7405898879ca01a0f6157156f93774fd1570b7e18635d",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_deepseek_complete_top25": {
+      "result_sha256": "fa0378c5f898b78f42b4e5928252d3e495125c2806b45c33448973965260d1a5",
+      "config_sha256": "5e02257ef82655fb89383a1698b3f3fcd9dd974489932679bb3a5c34a5340b60",
+      "parameters_sha256": "d4f700ce19ad6b0c4915bbc2dc85b7ea2262c2a237fb32a2fe14e03387b7e7cb",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_deepseek_noseq_top25": {
+      "result_sha256": "2a2ef5c0d2c2cc9d97b15baaa7dcbd33675852c2b418b8a0420fbaab0f3b1b89",
+      "config_sha256": "0f9c2d7bbd0c8a0191c202521f68eddb940f265fede0050147da15cd3893b0c7",
+      "parameters_sha256": "30913409f8ce45141e998d5f105833f9033ef7831caedd9d6538d5fee6e41644",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_deepseek_gate_seq_top25": {
+      "result_sha256": "0a898441a0b09d38ce81878e3a228d2627530767351e34d4d490871aa4cb4fbe",
+      "config_sha256": "a86bd577e0c592f36458534608b9b49b1b4bc65c008205e919e17b90d2ab5669",
+      "parameters_sha256": "42e5dcf5d3a2fb077742199767afb1616b290d463b097cde918c896c56aee8ce",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_deepseek_gate_top25": {
+      "result_sha256": "33850f3cb5819328b3abdeac1aaf4b0f688478a3a6bab1426508c55591fd9827",
+      "config_sha256": "c04739b2457f2266cb357009c526d777d583bf7f25b1ec45e41d113569872ed5",
+      "parameters_sha256": "54f125445dbfe371ee83842cf441b727f438be23e228c35359a4ab787e2f405c",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_deepseek_entity_top25": {
+      "result_sha256": "360e4144857fa663b295c0cdc9996c4ed3bc4eed273bba4784755beb0d2926a7",
+      "config_sha256": "648479c67ebbfbd183f39567e7ec2f5ff9b5ddba8ed3bde3ea1976d5f12e4a88",
+      "parameters_sha256": "fb6c5705dd45f0727efb6516fb26934614b18d9d84a2152e274d3608474c31c7",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "locomo_deepseek_no_speaker_top25": {
+      "result_sha256": "d535d897a9190a1787b7f721a2e19212b16d7fbd9080dbc9780ea415569a3050",
+      "config_sha256": "820e79b157cdc74de0cf9e409c1c2b93e431118799ea64559daa4a1f1f101d5c",
+      "parameters_sha256": "32e4f1dc6bf15fe4a917d34108454d9a4693a4bab223cdca9f3c0b3e548230e9",
+      "query_artifact_sha256": "70b14ccb623e120d6446edd25e4f8a8992179584e2f3763a289aee85675161d7"
+    },
+    "es_v02_luna_complete_top25": {
+      "result_sha256": "d4ac606d6784dec3181f3e9051a3e1cb99079d0f3049491e1196d8dead245c01",
+      "config_sha256": "ef84c724acc8b6ec0412219d0b4649e25346c514bf89731b2cbe0d14d08ae1d5",
+      "parameters_sha256": "e97c560129b650bc66d8c99bd6e67949712c8eb0478e327e9e21a8f779db6c37",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_luna_noseq_top25": {
+      "result_sha256": "2536a239269ec70572b66f0543d05008b5af40d17ffcb4471a853a93498d61a5",
+      "config_sha256": "46c90fb67c929fbe4b14b00aa8b03166a3f72a01027a1dce277760870e8179bd",
+      "parameters_sha256": "411bc4d3e3c857b3c9d1fb1d53c76e23ecf1e4194888bbb8094ec31c23786392",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_luna_gate_seq_top25": {
+      "result_sha256": "162d49aedc4b22271424321a943a1dcb8179618685d0807d8b7eb97243a478bc",
+      "config_sha256": "8656da2a0751f08e98643fe65cb647db6966fa58906028039ee31572e562574f",
+      "parameters_sha256": "5dae07bc3f2ef5c496d91e2737cc4d0e0eb71d34abb1faa316c1d298ca05236a",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_luna_gate_top25": {
+      "result_sha256": "a9172de88572b5fe8630ebae4d0f7bbe0b61d897422be2e3c782b064d98dc2f4",
+      "config_sha256": "4986fb9f1cef4c86fef9a9d5ed932fe6cc5bca6143ac427b13df42d3a62b9dbe",
+      "parameters_sha256": "527d14e61363a13a4e437af8a656fd47e3ccbfc17759c5e1bb1761f1d48c9beb",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_luna_entity_top25": {
+      "result_sha256": "24a11246f591097585d57583191263ed4a4a457ea87691e655706e2b2bc244bd",
+      "config_sha256": "f01923b9c0a6b1e21e315adf59b9115078a86b48b16a85c5270d97f587e2abc5",
+      "parameters_sha256": "e85149bc3c3b416bdeaff2ba61dcae73314794d5d6b2b42b6f3cf29c064fda27",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_luna_no_speaker_top25": {
+      "result_sha256": "825f6521d1695ce4050786023f0687ba7498667a4c54abbf787171d3a6d6cf98",
+      "config_sha256": "0b3186783d4835e2934b0ecf752516d70fd24ab228d990053609f06879635b20",
+      "parameters_sha256": "ca17c043de1a2fd128e0274905c13a870a1ee681ce9d2b25812c543eb667e28f",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_deepseek_complete_top25": {
+      "result_sha256": "daabd328ed7d98c100d090546944a1937357ea3615c8c92fe09f8a6e9b45064f",
+      "config_sha256": "f0937354e28f01ef6e2ef2e3a4a8bf9dd6f4acb2a896c3e5efdf66a8e21ad910",
+      "parameters_sha256": "24c1892b9264ab83c215a27cc0f05a006fd3eb155afda07b56c6d20a3379bffb",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_deepseek_noseq_top25": {
+      "result_sha256": "a4dc2d8efb7c4acb96884244739ce9c8791dd01d35c787b8ed7ca2960ce05275",
+      "config_sha256": "d4af940fa273fbc8ba0a968c8908a91e05d6f93206830569514784a68c778002",
+      "parameters_sha256": "8be8fe2fddbe3f7a5110d3b9b9f61a73f9f3ffe3b72a1efb90f0e1d4b02faa6c",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_deepseek_gate_seq_top25": {
+      "result_sha256": "daa9c81d509405a72ba2603a1a044b018f759656164c7c9d630ffa7c1e1bd08e",
+      "config_sha256": "fa974e4a457e9b05f06b846184c14f549374048b33921c6bf02a000041a762fd",
+      "parameters_sha256": "5219eb2ecc53b6e7d670ff9ecc724482e019d5923b4554d6070876fd39da8d21",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_deepseek_gate_top25": {
+      "result_sha256": "f26d346f01adfcebcefdd925d0f6716cc4dfc1ceb3a22cdaa6fd29a59501f05c",
+      "config_sha256": "a2cc8128425d49abe5b97fd5b728b7afdc18a46e4aebcb59810351f17a2083f5",
+      "parameters_sha256": "c76c06a68b5f57be1160bd85ea19a779dad482567930aa7078c29cb9fced9860",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_deepseek_entity_top25": {
+      "result_sha256": "1e31e3ab54dc9aa6fd027f270e1b076d63b604c4912d21e2b447cd907d67a71b",
+      "config_sha256": "b208a6be431635c654c3e33a8a5317670006f467d28720b47dfdfb4cbabaccec",
+      "parameters_sha256": "beb7d4f66d30d82c5afba9026d3a4966c2260ef9ba0ae8a89d277a2f1e06c782",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    },
+    "es_v02_deepseek_no_speaker_top25": {
+      "result_sha256": "52d41bcea1636d20ead91c7fe0a809e73ec0d3d10875841534e74602f61177d7",
+      "config_sha256": "bf211baffd8db1f78eb6bf32046335f89ac414cb3cb2eb7c7dd406bfd620162e",
+      "parameters_sha256": "4cec089457ecc1d30a53021bf3792574898e5e5a5517844202bdfce687584589",
+      "query_artifact_sha256": "96fa806f20e4335c19132991809d79a7a656ff63e241e3abdba2eda84af0c30f"
+    }
+  },
+  "tests": [
+    {
+      "group": "locomo_luna",
+      "left": "complete",
+      "right": "noseq",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 2.4251258811681775,
+      "qa_ci95": [
+        1.7260309667673717,
+        3.1398288016112788
+      ],
+      "cluster_ci95": [
+        1.5283648888647976,
+        3.317592097648376
+      ],
+      "scale": 1000,
+      "cluster_sums": [
+        7500,
+        5000,
+        -83,
+        4333,
+        7800,
+        1500,
+        8000,
+        8784,
+        2078,
+        3251
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 4,
+      "permutations": 1024,
+      "p": 0.00390625,
+      "holm": 0.03515625,
+      "reject": true
+    },
+    {
+      "group": "locomo_luna",
+      "left": "complete",
+      "right": "gate_seq",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 5.106998992950655,
+      "qa_ci95": [
+        4.104702920443102,
+        6.138670694864048
+      ],
+      "cluster_ci95": [
+        3.6761264725386664,
+        6.584579354188747
+      ],
+      "scale": 1000,
+      "cluster_sums": [
+        13333,
+        4667,
+        4917,
+        23222,
+        6666,
+        11583,
+        8667,
+        14984,
+        3885,
+        9501
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 2,
+      "permutations": 1024,
+      "p": 0.001953125,
+      "holm": 0.025390625,
+      "reject": true
+    },
+    {
+      "group": "locomo_luna",
+      "left": "gate_seq",
+      "right": "gate",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 0.6797583081570997,
+      "qa_ci95": [
+        0.35246727089627394,
+        1.0574018126888218
+      ],
+      "cluster_ci95": [
+        0.29239410020423684,
+        1.1318588782640717
+      ],
+      "scale": 2,
+      "cluster_sums": [
+        4,
+        2,
+        0,
+        2,
+        9,
+        2,
+        6,
+        0,
+        2,
+        0
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 16,
+      "permutations": 1024,
+      "p": 0.015625,
+      "holm": 0.078125,
+      "reject": false
+    },
+    {
+      "group": "locomo_luna",
+      "left": "complete",
+      "right": "entity",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 15.671701913393756,
+      "qa_ci95": [
+        13.843004783484393,
+        17.48607880161128
+      ],
+      "cluster_ci95": [
+        13.126558141527667,
+        18.219182928913188
+      ],
+      "scale": 1000,
+      "cluster_sums": [
+        24917,
+        6150,
+        40284,
+        30504,
+        38102,
+        33166,
+        30416,
+        28267,
+        37432,
+        42002
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 2,
+      "permutations": 1024,
+      "p": 0.001953125,
+      "holm": 0.025390625,
+      "reject": true
+    },
+    {
+      "group": "locomo_luna",
+      "left": "complete",
+      "right": "no_speaker",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 1.7972306143001007,
+      "qa_ci95": [
+        1.0668101711983886,
+        2.5406684290030213
+      ],
+      "cluster_ci95": [
+        0.6557531718610445,
+        2.882925302093578
+      ],
+      "scale": 1000,
+      "cluster_sums": [
+        3500,
+        -1000,
+        1667,
+        8366,
+        9133,
+        7958,
+        3750,
+        -1666,
+        4651,
+        -666
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 22,
+      "permutations": 1024,
+      "p": 0.021484375,
+      "holm": 0.0859375,
+      "reject": false
+    },
+    {
+      "group": "locomo_deepseek",
+      "left": "complete",
+      "right": "noseq",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 1.801863041289023,
+      "qa_ci95": [
+        1.1009390735146023,
+        2.5234164149043306
+      ],
+      "cluster_ci95": [
+        0.9307288326653308,
+        2.7507598303850966
+      ],
+      "scale": 1000,
+      "cluster_sums": [
+        7500,
+        5750,
+        -1583,
+        3750,
+        4357,
+        1209,
+        6500,
+        4284,
+        3601,
+        417
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 8,
+      "permutations": 1024,
+      "p": 0.0078125,
+      "holm": 0.0546875,
+      "reject": false
+    },
+    {
+      "group": "locomo_deepseek",
+      "left": "complete",
+      "right": "gate_seq",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 4.889828801611279,
+      "qa_ci95": [
+        3.8096110271903325,
+        5.973291792547835
+      ],
+      "cluster_ci95": [
+        3.3419662885861463,
+        6.621825205214871
+      ],
+      "scale": 1000,
+      "cluster_sums": [
+        14833,
+        8917,
+        1917,
+        23333,
+        4723,
+        9542,
+        8167,
+        8284,
+        7145,
+        10251
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 2,
+      "permutations": 1024,
+      "p": 0.001953125,
+      "holm": 0.025390625,
+      "reject": true
+    },
+    {
+      "group": "locomo_deepseek",
+      "left": "gate_seq",
+      "right": "gate",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 0.5035246727089627,
+      "qa_ci95": [
+        0.2014098690835851,
+        0.8308157099697885
+      ],
+      "cluster_ci95": [
+        0.12320583350658326,
+        0.9081831737690799
+      ],
+      "scale": 2,
+      "cluster_sums": [
+        2,
+        2,
+        -1,
+        4,
+        7,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 64,
+      "permutations": 1024,
+      "p": 0.0625,
+      "holm": 0.140625,
+      "reject": false
+    },
+    {
+      "group": "locomo_deepseek",
+      "left": "complete",
+      "right": "entity",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 14.04949647532729,
+      "qa_ci95": [
+        12.296482880161129,
+        15.863364803625377
+      ],
+      "cluster_ci95": [
+        11.536470124117692,
+        16.992403100775196
+      ],
+      "scale": 1000,
+      "cluster_sums": [
+        24834,
+        9733,
+        41784,
+        29779,
+        24958,
+        31708,
+        30667,
+        20151,
+        25824,
+        39585
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 2,
+      "permutations": 1024,
+      "p": 0.001953125,
+      "holm": 0.025390625,
+      "reject": true
+    },
+    {
+      "group": "locomo_deepseek",
+      "left": "complete",
+      "right": "no_speaker",
+      "n": 1986,
+      "clusters": 10,
+      "delta_pp": 1.152920443101712,
+      "qa_ci95": [
+        0.35681646525679755,
+        1.9457754279959718
+      ],
+      "cluster_ci95": [
+        0.2668016335672439,
+        2.0401069518716577
+      ],
+      "scale": 1000,
+      "cluster_sums": [
+        3000,
+        0,
+        667,
+        8583,
+        1549,
+        4500,
+        3250,
+        -2416,
+        4431,
+        -667
+      ],
+      "cluster_sizes": [
+        199,
+        105,
+        193,
+        260,
+        242,
+        158,
+        190,
+        239,
+        196,
+        204
+      ],
+      "extreme": 48,
+      "permutations": 1024,
+      "p": 0.046875,
+      "holm": 0.140625,
+      "reject": false
+    },
+    {
+      "group": "es_luna",
+      "left": "complete",
+      "right": "noseq",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 3.220541994878278,
+      "qa_ci95": [
+        2.1677949447307854,
+        4.3084528671918045
+      ],
+      "cluster_ci95": [
+        2.38661263825258,
+        3.964507262541536
+      ],
+      "scale": 10920,
+      "cluster_sums": [
+        47866,
+        -7020,
+        22183,
+        -1560,
+        29120,
+        27586,
+        5460,
+        22750,
+        40404,
+        4550,
+        20020,
+        12740,
+        50050,
+        38805,
+        7644,
+        0,
+        34944,
+        41860
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 36,
+      "permutations": 262144,
+      "p": 0.0001373291015625,
+      "holm": 0.002197265625,
+      "reject": true
+    },
+    {
+      "group": "es_luna",
+      "left": "complete",
+      "right": "gate_seq",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 1.5300306871103329,
+      "qa_ci95": [
+        0.3894176742628069,
+        2.693432458642635
+      ],
+      "cluster_ci95": [
+        0.47744378818778976,
+        2.647312790252098
+      ],
+      "scale": 32760,
+      "cluster_sums": [
+        -60060,
+        26130,
+        25053,
+        -21060,
+        114660,
+        -30953,
+        39312,
+        43680,
+        61152,
+        35490,
+        -7098,
+        85722,
+        65520,
+        70915,
+        41496,
+        -16380,
+        5460,
+        87360
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 2994,
+      "permutations": 262144,
+      "p": 0.01142120361328125,
+      "holm": 0.0685272216796875,
+      "reject": false
+    },
+    {
+      "group": "es_luna",
+      "left": "gate_seq",
+      "right": "gate",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 0.720677061385026,
+      "qa_ci95": [
+        -0.039831788172496156,
+        1.5297882427307201
+      ],
+      "cluster_ci95": [
+        0.0824762544880727,
+        1.3048850087053137
+      ],
+      "scale": 1260,
+      "cluster_sums": [
+        3990,
+        -1332,
+        315,
+        -1050,
+        420,
+        2058,
+        0,
+        210,
+        840,
+        315,
+        0,
+        -210,
+        525,
+        2290,
+        420,
+        0,
+        420,
+        1050
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 14800,
+      "permutations": 262144,
+      "p": 0.05645751953125,
+      "holm": 0.140625,
+      "reject": false
+    },
+    {
+      "group": "es_luna",
+      "left": "complete",
+      "right": "entity",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 18.99509708580505,
+      "qa_ci95": [
+        16.883105408603196,
+        21.123009187223786
+      ],
+      "cluster_ci95": [
+        15.869125875702048,
+        21.915841670135578
+      ],
+      "scale": 32760,
+      "cluster_sums": [
+        856674,
+        280098,
+        344258,
+        177450,
+        244608,
+        577759,
+        172536,
+        720720,
+        684138,
+        90090,
+        641004,
+        246792,
+        732732,
+        293202,
+        148512,
+        112476,
+        299208,
+        409500
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 2,
+      "permutations": 262144,
+      "p": 7.62939453125e-06,
+      "holm": 0.000152587890625,
+      "reject": true
+    },
+    {
+      "group": "es_luna",
+      "left": "complete",
+      "right": "no_speaker",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 2.1701643980405043,
+      "qa_ci95": [
+        1.2480535442924825,
+        3.123397613939649
+      ],
+      "cluster_ci95": [
+        1.4161605905167733,
+        3.0457915036692564
+      ],
+      "scale": 360360,
+      "cluster_sums": [
+        696696,
+        840840,
+        -38524,
+        180180,
+        510510,
+        99099,
+        360360,
+        300300,
+        72072,
+        210210,
+        1381380,
+        540540,
+        1381380,
+        115830,
+        432432,
+        384384,
+        588588,
+        780780
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 4,
+      "permutations": 262144,
+      "p": 1.52587890625e-05,
+      "holm": 0.000274658203125,
+      "reject": true
+    },
+    {
+      "group": "es_deepseek",
+      "left": "complete",
+      "right": "noseq",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 3.9755340529676815,
+      "qa_ci95": [
+        2.871412160848001,
+        5.146873683101559
+      ],
+      "cluster_ci95": [
+        2.8885854792918884,
+        5.0836901017754235
+      ],
+      "scale": 10920,
+      "cluster_sums": [
+        40222,
+        -3900,
+        16611,
+        -1560,
+        35490,
+        21385,
+        5460,
+        28210,
+        42224,
+        4550,
+        26390,
+        39130,
+        71890,
+        43615,
+        10374,
+        0,
+        49504,
+        60970
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 24,
+      "permutations": 262144,
+      "p": 9.1552734375e-05,
+      "holm": 0.001556396484375,
+      "reject": true
+    },
+    {
+      "group": "es_deepseek",
+      "left": "complete",
+      "right": "gate_seq",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 2.074389229256486,
+      "qa_ci95": [
+        0.9549822657676638,
+        3.209595799971906
+      ],
+      "cluster_ci95": [
+        1.017155491401254,
+        3.2080131992801086
+      ],
+      "scale": 32760,
+      "cluster_sums": [
+        -22386,
+        18798,
+        -11865,
+        3510,
+        133770,
+        5772,
+        16380,
+        70980,
+        85722,
+        51870,
+        -13650,
+        95004,
+        109200,
+        61555,
+        37674,
+        -16380,
+        81900,
+        60060
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 418,
+      "permutations": 262144,
+      "p": 0.00159454345703125,
+      "holm": 0.0223236083984375,
+      "reject": true
+    },
+    {
+      "group": "es_deepseek",
+      "left": "gate_seq",
+      "right": "gate",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 0.8540525354684646,
+      "qa_ci95": [
+        0.0396298637449081,
+        1.6652619749964883
+      ],
+      "cluster_ci95": [
+        0.36573844471024375,
+        1.374052474335575
+      ],
+      "scale": 252,
+      "cluster_sums": [
+        168,
+        -90,
+        63,
+        -210,
+        84,
+        84,
+        126,
+        -42,
+        294,
+        63,
+        84,
+        420,
+        231,
+        527,
+        84,
+        0,
+        84,
+        462
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 1736,
+      "permutations": 262144,
+      "p": 0.006622314453125,
+      "holm": 0.052978515625,
+      "reject": false
+    },
+    {
+      "group": "es_deepseek",
+      "left": "complete",
+      "right": "entity",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 18.273266556452395,
+      "qa_ci95": [
+        16.21756188747339,
+        20.431812754600365
+      ],
+      "cluster_ci95": [
+        15.433507250707148,
+        20.99709125360645
+      ],
+      "scale": 32760,
+      "cluster_sums": [
+        954408,
+        202878,
+        269861,
+        180180,
+        304668,
+        430885,
+        172536,
+        600600,
+        732732,
+        114660,
+        421512,
+        342342,
+        713622,
+        310830,
+        130494,
+        134316,
+        365820,
+        382200
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 2,
+      "permutations": 262144,
+      "p": 7.62939453125e-06,
+      "holm": 0.000152587890625,
+      "reject": true
+    },
+    {
+      "group": "es_deepseek",
+      "left": "complete",
+      "right": "no_speaker",
+      "n": 1130,
+      "clusters": 18,
+      "delta_pp": 2.348460290938167,
+      "qa_ci95": [
+        1.4715355441019158,
+        3.291186855180218
+      ],
+      "cluster_ci95": [
+        1.1621637822319881,
+        3.48042455336894
+      ],
+      "scale": 180180,
+      "cluster_sums": [
+        690690,
+        195195,
+        -375464,
+        90090,
+        390390,
+        81081,
+        144144,
+        435435,
+        246246,
+        105105,
+        465465,
+        -60060,
+        930930,
+        -32175,
+        261261,
+        222222,
+        465465,
+        525525
+      ],
+      "cluster_sizes": [
+        126,
+        30,
+        83,
+        34,
+        63,
+        80,
+        23,
+        68,
+        85,
+        27,
+        98,
+        82,
+        97,
+        72,
+        29,
+        19,
+        55,
+        59
+      ],
+      "extreme": 380,
+      "permutations": 262144,
+      "p": 0.0014495849609375,
+      "holm": 0.0217437744140625,
+      "reject": true
+    }
+  ]
+}

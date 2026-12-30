@@ -25,3 +25,10 @@ are not used by the current paper.
   paper/.
 - API keys, credentials, environments, downloaded model weights, and local
   configuration.
+
+## 2026-12-30 supplementary results
+
+The aggregate data for Tables 6–8 and the offline verification of 20 paired
+tests are in experiments/exp_2026_12_30_ablation_significance. See the
+directory's SHA256SUMS for this supplement, separate from the original
+snapshot manifest. Source revision in graph_memory is ceff0279.
