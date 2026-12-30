@@ -1,0 +1,408 @@
+{
+  "prepare_luna_v02": {
+    "models": {
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "answer": "gpt-6-luna",
+      "judge": null,
+      "extraction_reuse": "validated original18 graphs/entities; no new extraction"
+    },
+    "prompts": {
+      "entity_scaffold_chars": 2410,
+      "answer_system_chars": 1087,
+      "limit_chars": 5000,
+      "status": "unchanged generation prompts; no new answer-format normalization"
+    },
+    "generation": {
+      "scope": "complete method only; all1427 fresh answers; no prior prediction loaded",
+      "role": "pinned ES system plus user question/retrieved conversation",
+      "max_tokens": 128,
+      "workers": 8,
+      "reasoning_effort": "none",
+      "thinking": null,
+      "temperature": null,
+      "reader": "same complete answer-generation pipeline as original; evidence IDs unchanged by reader",
+      "API_timeout_seconds": 60,
+      "outer_transport_attempts": 10,
+      "SDK_retries": 2,
+      "backoff_seconds": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "expand_sequence": true,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_score_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 full pool, sequence disabled",
+      "query_protocol": "same ordered read-only vectors, context role,1536dims,L2float32; zero miss/live request"
+    },
+    "randomness": {
+      "retrieval": "deterministic tie-break retained",
+      "provider": "server nondeterminism possible; no seed injection"
+    },
+    "sampling": {
+      "order": "all released dataset rows",
+      "generation_first_stage": "fixed round-robin200 across18 users; remaining1227 after integrity check only",
+      "seed": "not used for provider or retrieval"
+    },
+    "source_commit": "f62c4ed2f838ef7d754a4419a27ca0a10b928c9c",
+    "command": "<ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/run.py --phase prepare --model luna --parameters <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/snapshots/prepare_luna_v02/parameters.json"
+  },
+  "retrieve_luna_v02": {
+    "models": {
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "answer": "gpt-6-luna",
+      "judge": null,
+      "extraction_reuse": "validated original18 graphs/entities; no new extraction"
+    },
+    "prompts": {
+      "entity_scaffold_chars": 2410,
+      "answer_system_chars": 1087,
+      "limit_chars": 5000,
+      "status": "unchanged generation prompts; no new answer-format normalization"
+    },
+    "generation": {
+      "scope": "complete method only; all1427 fresh answers; no prior prediction loaded",
+      "role": "pinned ES system plus user question/retrieved conversation",
+      "max_tokens": 128,
+      "workers": 8,
+      "reasoning_effort": "none",
+      "thinking": null,
+      "temperature": null,
+      "reader": "same complete answer-generation pipeline as original; evidence IDs unchanged by reader",
+      "API_timeout_seconds": 60,
+      "outer_transport_attempts": 10,
+      "SDK_retries": 2,
+      "backoff_seconds": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "expand_sequence": true,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_score_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 full pool, sequence disabled",
+      "query_protocol": "same ordered read-only vectors, context role,1536dims,L2float32; zero miss/live request"
+    },
+    "randomness": {
+      "retrieval": "deterministic tie-break retained",
+      "provider": "server nondeterminism possible; no seed injection"
+    },
+    "sampling": {
+      "order": "all released dataset rows",
+      "generation_first_stage": "fixed round-robin200 across18 users; remaining1227 after integrity check only",
+      "seed": "not used for provider or retrieval"
+    },
+    "source_commit": "086156b9ace2116a374eaa1231e20d8c800fd5f6",
+    "command": "<ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/run.py --phase retrieve --model luna --parameters <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/snapshots/retrieve_luna_v02/parameters.json"
+  },
+  "answers_luna_v02": {
+    "models": {
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "answer": "gpt-6-luna",
+      "judge": null,
+      "extraction_reuse": "validated original18 graphs/entities; no new extraction"
+    },
+    "prompts": {
+      "entity_scaffold_chars": 2410,
+      "answer_system_chars": 1087,
+      "limit_chars": 5000,
+      "status": "unchanged generation prompts; no new answer-format normalization"
+    },
+    "generation": {
+      "scope": "complete method only; all1427 fresh answers; no prior prediction loaded",
+      "role": "pinned ES system plus user question/retrieved conversation",
+      "max_tokens": 128,
+      "workers": 8,
+      "reasoning_effort": "none",
+      "thinking": null,
+      "temperature": null,
+      "reader": "same complete answer-generation pipeline as original; evidence IDs unchanged by reader",
+      "API_timeout_seconds": 60,
+      "outer_transport_attempts": 10,
+      "SDK_retries": 2,
+      "backoff_seconds": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "expand_sequence": true,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_score_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 full pool, sequence disabled",
+      "query_protocol": "same ordered read-only vectors, context role,1536dims,L2float32; zero miss/live request",
+      "artifact": "<ROOT>/outputs/es_sequence_repair_v02/luna/retrieval/complete/result.json",
+      "artifact_sha256": "951dc5b02dc2f17d414519dccc43c69520136fa02083f3218e39db2cc4caa012"
+    },
+    "randomness": {
+      "retrieval": "deterministic tie-break retained",
+      "provider": "server nondeterminism possible; no seed injection"
+    },
+    "sampling": {
+      "order": "all released dataset rows",
+      "generation_first_stage": "fixed round-robin200 across18 users; remaining1227 after integrity check only",
+      "seed": "not used for provider or retrieval"
+    },
+    "source_commit": "1d4b602e6e2d02bf561430d2e4105fd5fb26b8f7",
+    "command": "<ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/run.py --phase answers --model luna --parameters <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/snapshots/answers_luna_v02/parameters.json"
+  },
+  "prepare_deepseek_v02": {
+    "models": {
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "answer": "deepseek-flash",
+      "judge": null,
+      "extraction_reuse": "validated original18 graphs/entities; no new extraction"
+    },
+    "prompts": {
+      "entity_scaffold_chars": 2410,
+      "answer_system_chars": 1087,
+      "limit_chars": 5000,
+      "status": "unchanged generation prompts; no new answer-format normalization"
+    },
+    "generation": {
+      "scope": "complete method only; all1427 fresh answers; no prior prediction loaded",
+      "role": "pinned ES system plus user question/retrieved conversation",
+      "max_tokens": 128,
+      "workers": 8,
+      "reasoning_effort": null,
+      "thinking": "disabled",
+      "temperature": 0,
+      "reader": "same complete answer-generation pipeline as original; evidence IDs unchanged by reader",
+      "API_timeout_seconds": 60,
+      "outer_transport_attempts": 10,
+      "SDK_retries": 2,
+      "backoff_seconds": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "expand_sequence": true,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_score_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 full pool, sequence disabled",
+      "query_protocol": "same ordered read-only vectors, context role,1536dims,L2float32; zero miss/live request"
+    },
+    "randomness": {
+      "retrieval": "deterministic tie-break retained",
+      "provider": "server nondeterminism possible; no seed injection"
+    },
+    "sampling": {
+      "order": "all released dataset rows",
+      "generation_first_stage": "fixed round-robin200 across18 users; remaining1227 after integrity check only",
+      "seed": "not used for provider or retrieval"
+    },
+    "source_commit": "f62c4ed2f838ef7d754a4419a27ca0a10b928c9c",
+    "command": "<ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/run.py --phase prepare --model deepseek --parameters <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/snapshots/prepare_deepseek_v02/parameters.json"
+  },
+  "retrieve_deepseek_v02": {
+    "models": {
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "answer": "deepseek-flash",
+      "judge": null,
+      "extraction_reuse": "validated original18 graphs/entities; no new extraction"
+    },
+    "prompts": {
+      "entity_scaffold_chars": 2410,
+      "answer_system_chars": 1087,
+      "limit_chars": 5000,
+      "status": "unchanged generation prompts; no new answer-format normalization"
+    },
+    "generation": {
+      "scope": "complete method only; all1427 fresh answers; no prior prediction loaded",
+      "role": "pinned ES system plus user question/retrieved conversation",
+      "max_tokens": 128,
+      "workers": 8,
+      "reasoning_effort": null,
+      "thinking": "disabled",
+      "temperature": 0,
+      "reader": "same complete answer-generation pipeline as original; evidence IDs unchanged by reader",
+      "API_timeout_seconds": 60,
+      "outer_transport_attempts": 10,
+      "SDK_retries": 2,
+      "backoff_seconds": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "expand_sequence": true,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_score_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 full pool, sequence disabled",
+      "query_protocol": "same ordered read-only vectors, context role,1536dims,L2float32; zero miss/live request"
+    },
+    "randomness": {
+      "retrieval": "deterministic tie-break retained",
+      "provider": "server nondeterminism possible; no seed injection"
+    },
+    "sampling": {
+      "order": "all released dataset rows",
+      "generation_first_stage": "fixed round-robin200 across18 users; remaining1227 after integrity check only",
+      "seed": "not used for provider or retrieval"
+    },
+    "source_commit": "086156b9ace2116a374eaa1231e20d8c800fd5f6",
+    "command": "<ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/run.py --phase retrieve --model deepseek --parameters <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/snapshots/retrieve_deepseek_v02/parameters.json"
+  },
+  "answers_deepseek_v02": {
+    "models": {
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "answer": "deepseek-flash",
+      "judge": null,
+      "extraction_reuse": "validated original18 graphs/entities; no new extraction"
+    },
+    "prompts": {
+      "entity_scaffold_chars": 2410,
+      "answer_system_chars": 1087,
+      "limit_chars": 5000,
+      "status": "unchanged generation prompts; no new answer-format normalization"
+    },
+    "generation": {
+      "scope": "complete method only; all1427 fresh answers; no prior prediction loaded",
+      "role": "pinned ES system plus user question/retrieved conversation",
+      "max_tokens": 128,
+      "workers": 8,
+      "reasoning_effort": null,
+      "thinking": "disabled",
+      "temperature": 0,
+      "reader": "same complete answer-generation pipeline as original; evidence IDs unchanged by reader",
+      "API_timeout_seconds": 60,
+      "outer_transport_attempts": 10,
+      "SDK_retries": 2,
+      "backoff_seconds": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "expand_sequence": true,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_score_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 full pool, sequence disabled",
+      "query_protocol": "same ordered read-only vectors, context role,1536dims,L2float32; zero miss/live request",
+      "artifact": "<ROOT>/outputs/es_sequence_repair_v02/deepseek/retrieval/complete/result.json",
+      "artifact_sha256": "de1768fe45a79b51d3bbc7563200b1c7e12ce5a9db128b108b4d35306a581cd1"
+    },
+    "randomness": {
+      "retrieval": "deterministic tie-break retained",
+      "provider": "server nondeterminism possible; no seed injection"
+    },
+    "sampling": {
+      "order": "all released dataset rows",
+      "generation_first_stage": "fixed round-robin200 across18 users; remaining1227 after integrity check only",
+      "seed": "not used for provider or retrieval"
+    },
+    "source_commit": "1d4b602e6e2d02bf561430d2e4105fd5fb26b8f7",
+    "command": "<ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/run.py --phase answers --model deepseek --parameters <ROOT>/experiments/exp_2026_12_22_es_sequence_repair/snapshots/answers_deepseek_v02/parameters.json"
+  }
+}

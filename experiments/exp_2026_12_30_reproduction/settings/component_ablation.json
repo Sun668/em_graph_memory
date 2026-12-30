@@ -1,0 +1,1226 @@
+{
+  "es_v02_deepseek_complete_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "complete",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_complete_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_deepseek_complete_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_complete_top25/parameters.json"
+  },
+  "es_v02_deepseek_entity_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "entity",
+      "top_k": 25,
+      "entity_weight": 1.0,
+      "semantic_weight": 0.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_entity_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_deepseek_entity_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_entity_top25/parameters.json"
+  },
+  "es_v02_deepseek_gate_seq_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "gate_seq",
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_gate_seq_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_deepseek_gate_seq_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_gate_seq_top25/parameters.json"
+  },
+  "es_v02_deepseek_gate_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "gate",
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_gate_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_deepseek_gate_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_gate_top25/parameters.json"
+  },
+  "es_v02_deepseek_no_speaker_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "no_speaker",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_no_speaker_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_deepseek_no_speaker_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_no_speaker_top25/parameters.json"
+  },
+  "es_v02_deepseek_noseq_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "noseq",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_noseq_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_deepseek_noseq_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_deepseek_noseq_top25/parameters.json"
+  },
+  "es_v02_luna_complete_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "complete",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_complete_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_luna_complete_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_complete_top25/parameters.json"
+  },
+  "es_v02_luna_entity_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "entity",
+      "top_k": 25,
+      "entity_weight": 1.0,
+      "semantic_weight": 0.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_entity_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_luna_entity_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_entity_top25/parameters.json"
+  },
+  "es_v02_luna_gate_seq_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "gate_seq",
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_gate_seq_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_luna_gate_seq_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_gate_seq_top25/parameters.json"
+  },
+  "es_v02_luna_gate_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "gate",
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_gate_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_luna_gate_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_gate_top25/parameters.json"
+  },
+  "es_v02_luna_no_speaker_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "no_speaker",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_no_speaker_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_luna_no_speaker_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_no_speaker_top25/parameters.json"
+  },
+  "es_v02_luna_noseq_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "noseq",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "de9989c21054307ee59b08a3fec8540f3b8cfce9",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_noseq_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/es_v02_luna_noseq_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/es_v02_luna_noseq_top25/parameters.json"
+  },
+  "locomo_deepseek_complete_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "complete",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_complete_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_deepseek_complete_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_complete_top25/parameters.json"
+  },
+  "locomo_deepseek_entity_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "entity",
+      "top_k": 25,
+      "entity_weight": 1.0,
+      "semantic_weight": 0.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_entity_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_deepseek_entity_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_entity_top25/parameters.json"
+  },
+  "locomo_deepseek_gate_seq_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "gate_seq",
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_gate_seq_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_deepseek_gate_seq_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_gate_seq_top25/parameters.json"
+  },
+  "locomo_deepseek_gate_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "gate",
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_gate_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_deepseek_gate_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_gate_top25/parameters.json"
+  },
+  "locomo_deepseek_no_speaker_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "no_speaker",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_no_speaker_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_deepseek_no_speaker_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_no_speaker_top25/parameters.json"
+  },
+  "locomo_deepseek_noseq_top25": {
+    "models": {
+      "case": "deepseek",
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "noseq",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_noseq_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_deepseek_noseq_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_deepseek_noseq_top25/parameters.json"
+  },
+  "locomo_luna_complete_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "complete",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_complete_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_luna_complete_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_complete_top25/parameters.json"
+  },
+  "locomo_luna_entity_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "entity",
+      "top_k": 25,
+      "entity_weight": 1.0,
+      "semantic_weight": 0.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_entity_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_luna_entity_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_entity_top25/parameters.json"
+  },
+  "locomo_luna_gate_seq_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "gate_seq",
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_gate_seq_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_luna_gate_seq_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_gate_seq_top25/parameters.json"
+  },
+  "locomo_luna_gate_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "gate",
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_gate_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_luna_gate_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_gate_top25/parameters.json"
+  },
+  "locomo_luna_no_speaker_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "no_speaker",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_no_speaker_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_luna_no_speaker_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_no_speaker_top25/parameters.json"
+  },
+  "locomo_luna_noseq_top25": {
+    "models": {
+      "case": "luna",
+      "extraction": "gpt-6-luna",
+      "question_extraction": "gpt-6-luna",
+      "embedding": "text-embedding-3-small",
+      "vector_dimension": 1536,
+      "normalization": "l2_float32_v1",
+      "query_role": "context",
+      "answer": "not invoked; existingTop25 retained",
+      "judge": "not invoked; gpt-6-solTop25 retained"
+    },
+    "prompts": {
+      "new_scaffold_chars": 0,
+      "inherited_entity_scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "answer_and_judge": "no runtime prompt"
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "no answer generation, no judging; existingTop25 unchanged"
+    },
+    "retrieval": {
+      "method": "noseq",
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "fill_to_top_k": true
+    },
+    "randomness": {
+      "PYTHONHASHSEED": 0,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "tie_break": "current retriever score then dialog ID; no ranking changes"
+    },
+    "sampling": {
+      "scope": "all original ordered QA, no sampling",
+      "categories": "all; ES recall excludes261abstention and36no-direct-ID",
+      "seed": "not used"
+    },
+    "source_commit": "58ccbedb6044c40ba6efeb2535611ad7c1b4e666",
+    "command": "RESEARCH_RUN_CLASS=formal RESEARCH_PARAMETER_SNAPSHOT=<ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_noseq_top25/parameters.json RESEARCH_CONDITION_DIR=<ROOT>/outputs/component_ablation_v01/locomo_luna_noseq_top25 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 <ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_30_component_ablation/run.py --parameters <ROOT>/experiments/exp_2026_12_30_component_ablation/snapshots/locomo_luna_noseq_top25/parameters.json"
+  }
+}

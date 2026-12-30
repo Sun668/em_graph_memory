@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/slptongji/ES-MemEval",
+  "commit": "692624208acc077b8867698c1d6fcd998dee641a",
+  "files": {
+    "qa_experiment.py": "0607d0316d508db0002fb63e18ab86f3dbd2119ec6d90978d7170ed3db99b1db",
+    "f1_score.py": "b9b865fa8aca4e2ef06b0b595e3a6c07193900065af00ca5536575f346ffddc6"
+  },
+  "f1_remote_verified_sha256": "b9b865fa8aca4e2ef06b0b595e3a6c07193900065af00ca5536575f346ffddc6"
+}

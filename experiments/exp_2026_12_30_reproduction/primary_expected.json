@@ -1,0 +1,23 @@
+{
+  "mean_difference": 0.04737411883182276,
+  "paired_qa_bootstrap": {
+    "resamples": 10000,
+    "confidence_interval_95": [
+      0.03650392749244714,
+      0.05842503776435046
+    ],
+    "two_sided_zero_p": 0.00019998000199980003
+  },
+  "conversation_cluster_bootstrap": {
+    "resamples": 10000,
+    "clusters": 10,
+    "estimator": "mean over all QA rows after resampling whole conversations",
+    "confidence_interval_95": [
+      0.03528610503282276,
+      0.06012371431583468
+    ],
+    "two_sided_zero_p": 0.00019998000199980003
+  },
+  "a_mean": 0.7974682779456193,
+  "b_mean": 0.8448423967774421
+}

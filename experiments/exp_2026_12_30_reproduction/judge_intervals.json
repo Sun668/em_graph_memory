@@ -1,0 +1,46 @@
+{
+  "locomo": {
+    "luna": {
+      "mean_difference_0_2": 0.028700906344410877,
+      "cluster_bootstrap_95_interval": [
+        0.0034599518060783006,
+        0.05183260739792292
+      ],
+      "clusters": 10,
+      "replicates": 3000,
+      "seed": 20261222
+    },
+    "deepseek": {
+      "mean_difference_0_2": 0.06042296072507553,
+      "cluster_bootstrap_95_interval": [
+        0.03240165866038249,
+        0.08595374930561975
+      ],
+      "clusters": 10,
+      "replicates": 3000,
+      "seed": 20261222
+    }
+  },
+  "es": {
+    "luna": {
+      "mean_difference_0_2": 0.032936229852838124,
+      "cluster_bootstrap_95_interval": [
+        0.004653039983953748,
+        0.06124296976927327
+      ],
+      "clusters": 18,
+      "replicates": 3000,
+      "seed": 20261222
+    },
+    "deepseek": {
+      "mean_difference_0_2": 0.04134548002803083,
+      "cluster_bootstrap_95_interval": [
+        0.014694233750372692,
+        0.0718110506813292
+      ],
+      "clusters": 18,
+      "replicates": 3000,
+      "seed": 20261222
+    }
+  }
+}

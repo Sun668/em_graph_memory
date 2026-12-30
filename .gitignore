@@ -31,3 +31,15 @@ paper/arxiv/*.log
 paper/arxiv/*.out
 paper/arxiv/*.pdf
 paper/arxiv/*.synctex.gz
+
+# Publication sources and local delivery files stay outside new releases.
+paper/
+.paper/
+*.tex
+*.bib
+*.docx
+*.pdf
+*.pptx
+*.key
+*.pages
+.research/

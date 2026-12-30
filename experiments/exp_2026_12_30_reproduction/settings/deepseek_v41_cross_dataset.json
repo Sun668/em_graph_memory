@@ -1,0 +1,345 @@
+{
+  "v01_deepseek_locomo_prepare": {
+    "models": {
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "answer": "deepseek-flash (later answer stages only)",
+      "judge": "not run",
+      "requested_version": "DeepSeek-V4.1-Flash-1214",
+      "wire_model": "deepseek-flash",
+      "version_evidence": "official update 2026-12-14; API reports alias and service fingerprint, not immutable dated model ID"
+    },
+    "prompts": {
+      "extraction": "unchanged active ENTITY_EXTRACTION_PROMPT v4",
+      "scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "reasoning_effort": "thinking disabled",
+      "extraction_requested_temperature": 0.3,
+      "gpt6_wire_temperature": "omitted; reasoning none",
+      "extraction_max_completion_tokens": 2500,
+      "api_retries": 10,
+      "json_parse_attempts": 3,
+      "wire_temperature": 0.3
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "preparation does not generate benchmark answers"
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 fullpool nosequence",
+      "stages": "later; fresh graph and query preparation only"
+    },
+    "randomness": {
+      "graph": "thread completion order may differ; deterministic postprocessing and ranking ties retained",
+      "provider": "fixed model ID, reasoning none; server nondeterminism is possible",
+      "statistics_seed": 20261222,
+      "upstream_category5": "unchanged unseeded; later LoCoMo answers only"
+    },
+    "sampling": {
+      "filter": null,
+      "order": "dataset order",
+      "subsampling": null
+    },
+    "source_commit": "12541a3f779a37b93a77ea77d4ac94c8b8145c82",
+    "command": "OPENAI_MODEL=deepseek-flash RESEARCH_OUTPUT_ROOT=<ROOT>/outputs/deepseek_v41_cross_dataset bash experiments/exp_2026_12_22_deepseek_v41_cross_dataset/run.sh prepare --dataset locomo --run-id v01_deepseek_locomo_prepare --workers 8"
+  },
+  "v02b_deepseek_es_prepare_shared128": {
+    "models": {
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "answer": "deepseek-flash (later answer stages only)",
+      "judge": "not run",
+      "requested_version": "DeepSeek-V4.1-Flash-1214",
+      "wire_model": "deepseek-flash",
+      "version_evidence": "official update 2026-12-14; API reports alias and service fingerprint, not immutable dated model ID"
+    },
+    "prompts": {
+      "extraction": "unchanged active ENTITY_EXTRACTION_PROMPT v4",
+      "scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "reasoning_effort": "thinking disabled",
+      "extraction_requested_temperature": 0.3,
+      "gpt6_wire_temperature": "omitted; reasoning none",
+      "extraction_max_completion_tokens": 2500,
+      "api_retries": 10,
+      "json_parse_attempts": 3,
+      "wire_temperature": 0.3
+    },
+    "generation": {
+      "status": "not-applicable",
+      "reason": "preparation does not generate benchmark answers"
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 fullpool nosequence",
+      "stages": "later; fresh graph and query preparation only"
+    },
+    "randomness": {
+      "graph": "thread completion order may differ; deterministic postprocessing and ranking ties retained",
+      "provider": "fixed model ID, reasoning none; server nondeterminism is possible",
+      "statistics_seed": 20261222,
+      "upstream_category5": "unchanged unseeded; later LoCoMo answers only"
+    },
+    "sampling": {
+      "filter": null,
+      "order": "dataset order",
+      "subsampling": null
+    },
+    "source_commit": "cae3f60700699c6a7f001b8077b0e6425a71333e",
+    "command": "EM_GRAPH_OPENAI_EMBED_BATCH_SIZE=128 OPENAI_MODEL=deepseek-flash RESEARCH_OUTPUT_ROOT=<ROOT>/outputs/deepseek_v41_cross_dataset bash experiments/exp_2026_12_22_deepseek_v41_cross_dataset/run.sh prepare --dataset es --run-id v02b_deepseek_es_prepare_shared128 --workers 8"
+  },
+  "v05b_locomo_dense": {
+    "models": {
+      "extraction": null,
+      "question_extraction": null,
+      "embedding": "text-embedding-3-small",
+      "answer": "deepseek-flash",
+      "judge": "not run",
+      "requested_version": "DeepSeek-V4.1-Flash-1214",
+      "wire_model": "deepseek-flash",
+      "version_evidence": "official update 2026-12-14; API reports alias and service fingerprint, not immutable dated model ID"
+    },
+    "prompts": {
+      "extraction": "unchanged active ENTITY_EXTRACTION_PROMPT v4",
+      "scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "reasoning_effort": "thinking disabled",
+      "extraction_requested_temperature": 0.3,
+      "gpt6_wire_temperature": "omitted; reasoning none",
+      "extraction_max_completion_tokens": 2500,
+      "api_retries": 10,
+      "json_parse_attempts": 3,
+      "wire_temperature": 0.3
+    },
+    "generation": {
+      "role": "user; unchanged upstream branch for non-GPT-3.5 model names",
+      "requested_temperature": 0,
+      "wire_temperature": 0,
+      "thinking": "disabled",
+      "max_tokens": 32,
+      "batch_size": 1,
+      "sample_workers": 8,
+      "reader_context_mode": "raw",
+      "prompts": "unchanged frozen LoCoMo QA and category2/category5 branches",
+      "prior_prediction_reuse": false,
+      "per_conversation_usd_cap": 0.4
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 fullpool nosequence",
+      "stages": "later; fresh graph and query preparation only",
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": true,
+      "sequence_secondary_scale": 0.5,
+      "variant": "A"
+    },
+    "randomness": {
+      "graph": "thread completion order may differ; deterministic postprocessing and ranking ties retained",
+      "provider": "fixed model ID, reasoning none; server nondeterminism is possible",
+      "statistics_seed": 20261222,
+      "upstream_category5": "unchanged unseeded; later LoCoMo answers only",
+      "processes": "unseeded independent upstream RNG per conversation; original dataset result order"
+    },
+    "sampling": {
+      "filter": null,
+      "order": "dataset order",
+      "subsampling": null
+    },
+    "source_commit": "aeea243c5783ea9126215cff71fab28d00754cef",
+    "command": "<ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_07_27_locomo_stack_refactor/formal_graph.py --scope all10 --variant A --top-k 25 --reader-context-mode raw --extract-model deepseek-flash --embedding-model text-embedding-3-small --answer-model deepseek-flash --sample-workers 8 --cache-dir <ROOT>/outputs/deepseek_v41_cross_dataset/locomo/cache --query-artifact <ROOT>/outputs/deepseek_v41_cross_dataset/locomo/preparation/query_vectors.npz --output-root <ROOT>/outputs/deepseek_v41_cross_dataset/locomo/answers --run-id v05b_locomo_dense"
+  },
+  "v07_locomo_time": {
+    "models": {
+      "extraction": "deepseek-flash",
+      "question_extraction": "deepseek-flash",
+      "embedding": "text-embedding-3-small",
+      "answer": "deepseek-flash",
+      "judge": "not run",
+      "requested_version": "DeepSeek-V4.1-Flash-1214",
+      "wire_model": "deepseek-flash",
+      "version_evidence": "official update 2026-12-14; API reports alias and service fingerprint, not immutable dated model ID"
+    },
+    "prompts": {
+      "extraction": "unchanged active ENTITY_EXTRACTION_PROMPT v4",
+      "scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "reasoning_effort": "thinking disabled",
+      "extraction_requested_temperature": 0.3,
+      "gpt6_wire_temperature": "omitted; reasoning none",
+      "extraction_max_completion_tokens": 2500,
+      "api_retries": 10,
+      "json_parse_attempts": 3,
+      "wire_temperature": 0.3
+    },
+    "generation": {
+      "role": "user; unchanged upstream branch for non-GPT-3.5 model names",
+      "requested_temperature": 0,
+      "wire_temperature": 0,
+      "thinking": "disabled",
+      "max_tokens": 32,
+      "batch_size": 1,
+      "sample_workers": 8,
+      "reader_context_mode": "point_time_first",
+      "prompts": "unchanged frozen LoCoMo QA and category2/category5 branches",
+      "prior_prediction_reuse": false,
+      "per_conversation_usd_cap": 0.4
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.3,
+      "semantic_weight": 0.7,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 fullpool nosequence",
+      "stages": "later; fresh graph and query preparation only",
+      "semantic_score_normalization": "none",
+      "expand_sequence": true,
+      "force_full_pool": false,
+      "sequence_secondary_scale": 0.5,
+      "variant": "B"
+    },
+    "randomness": {
+      "graph": "thread completion order may differ; deterministic postprocessing and ranking ties retained",
+      "provider": "fixed model ID, reasoning none; server nondeterminism is possible",
+      "statistics_seed": 20261222,
+      "upstream_category5": "unchanged unseeded; later LoCoMo answers only",
+      "processes": "unseeded independent upstream RNG per conversation; original dataset result order"
+    },
+    "sampling": {
+      "filter": null,
+      "order": "dataset order",
+      "subsampling": null
+    },
+    "source_commit": "fafdd31f8324bbae610cec5aab40fa910862f3c9",
+    "command": "<ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_07_27_locomo_stack_refactor/formal_graph.py --scope all10 --variant B --top-k 25 --reader-context-mode point_time_first --extract-model deepseek-flash --embedding-model text-embedding-3-small --answer-model deepseek-flash --sample-workers 8 --cache-dir <ROOT>/outputs/deepseek_v41_cross_dataset/locomo/cache --query-artifact <ROOT>/outputs/deepseek_v41_cross_dataset/locomo/preparation/query_vectors.npz --output-root <ROOT>/outputs/deepseek_v41_cross_dataset/locomo/answers --run-id v07_locomo_time"
+  },
+  "v08b_es_dense": {
+    "models": {
+      "extraction": null,
+      "question_extraction": null,
+      "embedding": "text-embedding-3-small",
+      "answer": "deepseek-flash",
+      "judge": "not run",
+      "requested_version": "DeepSeek-V4.1-Flash-1214",
+      "wire_model": "deepseek-flash",
+      "version_evidence": "official update 2026-12-14; API reports alias and service fingerprint, not immutable dated model ID"
+    },
+    "prompts": {
+      "extraction": "unchanged active ENTITY_EXTRACTION_PROMPT v4",
+      "scaffold_chars": 2410,
+      "limit_chars": 5000,
+      "reasoning_effort": "thinking disabled",
+      "extraction_requested_temperature": 0.3,
+      "gpt6_wire_temperature": "omitted; reasoning none",
+      "extraction_max_completion_tokens": 2500,
+      "api_retries": 10,
+      "json_parse_attempts": 3,
+      "wire_temperature": 0.3
+    },
+    "generation": {
+      "messages": "pinned upstream ES system task plus user question and retrieved memory",
+      "thinking": "disabled",
+      "wire_temperature": 0,
+      "max_tokens": 128,
+      "workers": 8,
+      "answer_cleaner": "anchored Answer prefix only; no arbitrary terminal character stripping",
+      "first_stage": "predefined round-robin200 across18 users; independent offline F1 before remaining rows",
+      "prior_historical_prediction_reuse": false,
+      "transport_retry": {
+        "outer_attempts": 10,
+        "sdk_retries_per_attempt": 2,
+        "timeout_seconds": 60,
+        "backoff_seconds": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          20,
+          20,
+          20,
+          20
+        ],
+        "retryable": "connection, timeout, rate limit, server5xx only",
+        "request_contents": "unchanged",
+        "failed_request_billing": "unknown; successful response usage recorded"
+      }
+    },
+    "retrieval": {
+      "top_k": 25,
+      "entity_weight": 0.0,
+      "semantic_weight": 1.0,
+      "sequence_scale": 0.5,
+      "entity_min_rel_score": 0.5,
+      "entity_top_k_per_key": 20,
+      "who_only_dampen": 0.25,
+      "degree_discount": true,
+      "semantic_normalization": "none",
+      "signed_cosine": true,
+      "fill_to_top_k": true,
+      "dense_control": "entity0 semantic1 fullpool nosequence",
+      "stages": "later; fresh graph and query preparation only",
+      "semantic_score_normalization": "none",
+      "expand_sequence": false,
+      "force_full_pool": true,
+      "sequence_secondary_scale": 0.5,
+      "artifact": "<ROOT>/outputs/deepseek_v41_cross_dataset/es/retrieval/A.json",
+      "artifact_sha256": "24bcce7ec909e17118164cd6e25e4582b1497a3e1fc6397c33b40d925a77fc75",
+      "variant": "A"
+    },
+    "randomness": {
+      "graph": "thread completion order may differ; deterministic postprocessing and ranking ties retained",
+      "provider": "fixed model ID, reasoning none; server nondeterminism is possible",
+      "statistics_seed": 20261222,
+      "upstream_category5": "unchanged unseeded; later LoCoMo answers only",
+      "processes": "unseeded independent upstream RNG per conversation; original dataset result order"
+    },
+    "sampling": {
+      "filter": null,
+      "order": "dataset order",
+      "subsampling": null
+    },
+    "source_commit": "ba4202b673092af91c3dfe9d56e78a5472a404f5",
+    "command": "<ROOT>/outputs/runtime/bin/python <ROOT>/experiments/exp_2026_12_22_deepseek_v41_cross_dataset/es_answers.py --variant A --run-id v08b_es_dense --workers 8"
+  }
+}
